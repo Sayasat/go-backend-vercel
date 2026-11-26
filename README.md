@@ -1,6 +1,6 @@
 # Deployment pipeline (exercise 3.2)
 
-Deployed app: https://go-backend-ping.vercel.app/ping
+Deployed app: https://go-backend-ping-lemon.vercel.app/ping
 
 Every push to the main branch deploys a new version of the app to Vercel.
 This is done with GitHub Actions, the workflow is in `.github/workflows/deploy.yaml`.
